@@ -35,7 +35,24 @@ cd farmdefi-lending
 
 ## 📦 Step 2: Install Dependencies
 
-### Install Backend Dependencies
+### Option A: Automated Installation (Recommended)
+
+Run the installation script:
+
+```bash
+chmod +x install.sh
+./install.sh
+```
+
+The script will:
+- Check prerequisites (Node.js, npm)
+- Install all backend dependencies
+- Install all frontend dependencies
+- Show you next steps
+
+### Option B: Manual Installation
+
+**Install Backend Dependencies:**
 
 ```bash
 npm install
@@ -46,7 +63,7 @@ This will install:
 - OpenZeppelin contracts
 - All required dev dependencies
 
-### Install Frontend Dependencies
+**Install Frontend Dependencies:**
 
 ```bash
 cd client
