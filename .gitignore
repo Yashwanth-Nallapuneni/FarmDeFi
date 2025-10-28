@@ -1,0 +1,23 @@
+node_modules
+.env
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Hardhat files
+cache
+artifacts
+
+# Client
+client/node_modules
+client/dist
+client/.env
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+.DS_Store
+
