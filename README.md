@@ -15,33 +15,30 @@ A blockchain-based lending platform that connects farmers directly with lenders,
 
 ## 🚀 Quick Start
 
-### Prerequisites
-- Node.js v16 or higher
-- npm or yarn
-- MetaMask browser extension
+### For First-Time Setup
 
-### Installation
+If you're cloning this repository, follow the **[SETUP.md](SETUP.md)** guide for detailed step-by-step instructions.
 
-1. Install dependencies:
+### Quick Run (If Already Set Up)
+
+**Terminal 1** - Start blockchain:
 ```bash
-npm install
-cd client && npm install && cd ..
+npx hardhat node
 ```
 
-2. Start local blockchain and deploy contracts:
+**Terminal 2** - Deploy contracts:
 ```bash
-npm run node
+npx hardhat run scripts/deploy.js --network localhost
 ```
 
-3. In a new terminal, deploy contracts and start the frontend:
+**Terminal 3** - Start frontend:
 ```bash
-npm run deploy
-npm run client
+cd client && npm run dev
 ```
 
-4. Open your browser to `http://localhost:5173`
+Then open http://localhost:5173 and connect MetaMask to Chain ID 1338.
 
-5. Connect MetaMask to localhost:8545 (Chain ID: 1337)
+📖 **Need detailed instructions?** See [SETUP.md](SETUP.md)
 
 ## 📝 Smart Contracts
 
